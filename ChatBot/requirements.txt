@@ -1,0 +1,9 @@
+streamlit
+streamlit_chat
+
+langchain_community
+langchain_ollama
+langchain
+langchain-cpu
+InstructorEmbedding
+sentence-transformers==2.2.2
