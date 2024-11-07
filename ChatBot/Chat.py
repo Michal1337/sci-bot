@@ -1,3 +1,5 @@
+from typing import Dict
+
 from langchain.chains import (create_history_aware_retriever,
                               create_retrieval_chain)
 from langchain.chains.combine_documents import create_stuff_documents_chain
@@ -10,7 +12,7 @@ from langchain_ollama import ChatOllama
 
 
 class ChatDCS:
-    def __init__(self):
+    def __init__(self) -> None:
         self.store = {}
 
         self.llm = ChatOllama(model="llama3.2:latest")
@@ -36,7 +38,10 @@ class ChatDCS:
             "{context}"
         )
 
-    def ingest(self, db_path: str):
+    def ingest(self, db_path: str) -> None:
+        """
+        Load the database and create the conversational chain.
+        """
         model = "hkunlp/instructor-xl"
         kwargs = {"device": "cpu"}
         embeddings = HuggingFaceInstructEmbeddings(
@@ -89,12 +94,18 @@ class ChatDCS:
             output_messages_key="answer",
         )
 
-    def get_session_history(self, session_id: str):
+    def get_session_history(self, session_id: str) -> ChatMessageHistory:
+        """
+        Get the chat history for a given session ID.
+        """
         if session_id not in self.store:
             self.store[session_id] = ChatMessageHistory()
         return self.store[session_id]
 
-    def ask(self, query: str, session_id: str = "abc123"):
+    def ask(self, query: str, session_id: str = "abc123") -> Dict[str, str]:
+        """
+        Ask a question and get a response.
+        """
         response = self.conversational_rag_chain.invoke(
             {"input": query},
             config={

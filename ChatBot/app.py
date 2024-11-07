@@ -1,11 +1,9 @@
-import pandas as pd
 import streamlit as st
-from streamlit_chat import message
 
 from Chat import ChatDCS
 
 
-def reset_conversation():
+def reset_conversation() -> None:
     st.session_state["messages"] = []
     st.session_state.context = None
     st.session_state["assistant"].store = {}
@@ -16,12 +14,12 @@ def reset_conversation():
 # ==========================================================================
 
 # Paths
-db_path = "assets/db1"
+db_path = "assets/db_instructor"
 user_avatar = "assets/user.png"
 bot_avatar = "assets/bot.png"
 
 # Initial page config
-st.set_page_config(page_title="SciBot", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="SciBot", layout="wide")
 st.title("SciBot")
 footer_html = """<footer>
 <p>NLP 2024</p>
