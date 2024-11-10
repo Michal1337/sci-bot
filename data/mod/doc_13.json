@@ -1,0 +1,7 @@
+{
+    "page_content": "This paper presents a novel approach to constructing non-parallel algorithm portfolios using case-based reasoning and greedy algorithms. We explore the feasibility of adapting this method for parallel computing environments with 64 cores or more, which we will investigate further in future research.\n\n9   Conclusions\nThis study introduces WG, a constructor for algorithm portfolios that utilizes case-based reasoning and a greedy approach. It redefines the parallel portfolio construction problem as an integer-programming issue and extends WG to RSR-WG, a constructor for parallel portfolios based on the optimal solution properties of the inherent integer-programming problem. To tackle problems one at a time, RSR-WG generates offline portfolios of deterministic algorithms.\n\nExperimental results demonstrate that the parallel algorithm portfolios created by RSR-WG exhibit statistical significance over those produced by naive parallel versions of widely used portfolio constructors. Furthermore, with only a few additional processors, RSR-WG portfolios are comparable to an oracle solver running on a single processor.",
+    "metadata": {
+        "source": "../../data/pdfs/Yun i Epstein - 2012 - Learning Algorithm Portfolios for Parallel Execution.pdf",
+        "chunk_idx": 72
+    }
+}

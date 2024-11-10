@@ -11,11 +11,11 @@ from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_ollama import ChatOllama
 
 
-class ChatDCS:
-    def __init__(self) -> None:
+class SciBot:
+    def __init__(self, llm: str) -> None:
         self.store = {}
 
-        self.llm = ChatOllama(model="llama3.2:latest")
+        self.llm = ChatOllama(model=llm)
         # ===============================================
 
         ### Contextualize question ###
@@ -58,7 +58,7 @@ class ChatDCS:
 
         self.retriever = db.as_retriever(
             search_type="mmr",  # “similarity” (default), “mmr”, or “similarity_score_threshold”
-            search_kwargs={"k": 4},
+            search_kwargs={"k": 6},
         )
 
         contextualize_q_prompt = ChatPromptTemplate.from_messages(

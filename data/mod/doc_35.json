@@ -1,0 +1,7 @@
+{
+    "page_content": "BETWEEN between two other nodes, a and c, on the tour achieves constant time complexity by utilizing a two-level tree data structure for tour representation [9]. Furthermore, the operation determines within O(k) time q[1..2k]a st h ei n v e r s e permutation to p, meaning it calculates the inverse permutation for which q[p[i]] = i for 1 \u2264 i \u2264 2k. The permutation p and its inverse are used by the operation Cycles to calculate cycle counts and associate each node in t[1..2k] with its corresponding cycle number. As shown in Sect. 5.3, all nodes of a cycle can be traversed in O(k) time.\n\nThe operation ShortestCycle identifies the cycle containing the lowest number of nodes. By summing the size of each tour segment belonging to the cycle, the size of each cycle is found. Utilizing an appropriate data structure for representing a tour allows the size of a tour segment to be computed (or estimated) in constant time, resulting in O(k) time complexity for ShortestCycle, considering there are 2k such segments.\n\nLastly, the operation Cycle determines the number of the cycle containing a given node. Only nodes within the current t-sequence are labeled with cycle numbers; however, we",
+    "metadata": {
+        "source": "../../data/pdfs/Helsgaun - 2009 - General k-opt submoves for the Lin\u2013Kernighan TSP heuristic.pdf",
+        "chunk_idx": 35
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "page_content": "Document: Improving Solver Generalization through Pseudo Instance Generation \n\nSuppose that a trained solver excels at solving all current instances in the training set. A valuable addition to this set would be a new instance that poses a challenge, i.e., one that the current solver struggles with. Drawing inspiration from this idea, a pseudo instance can be designed and added to the training set. This approach aims to enhance the generalization of the learned solver. The concept revolves around creating instances that are difficult for the current solver to solve well, thereby improving its overall performance. \n\nTo generate such pseudo instances, it is essential to identify areas where the solver falls short. By pinpointing these weaknesses, one can craft targeted training examples that specifically address these deficiencies. This process can be initiated by analyzing the solver's performance on existing instances and identifying patterns or features that contribute to its struggles. With this insight, novel instances can be created that mimic these challenging characteristics, effectively pushing the boundaries of what the solver can accomplish. By incorporating these pseudo instances into the training set, the solver is forced to adapt and refine its capabilities, ultimately leading to improved generalization and performance on unseen data.",
+    "metadata": {
+        "source": "../../data/pdfs/Tang and Yao - 2024 - Learn to optimize\u2014a brief overview.pdf",
+        "chunk_idx": 32
+    }
+}

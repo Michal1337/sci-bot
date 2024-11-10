@@ -1,0 +1,7 @@
+{
+    "page_content": "Andr\u00b4e Biedenkapp, H. Furkan Bozkurt, Theresa Eimer, Frank Hutter, & Marius Lindauer.\nConfiguring Dynamic Algorithms: A Novel Meta-Algorithmic Framework.\n\nIn the context of Artificial Intelligence, optimizing metaheuristics has been a long-standing challenge.\nMauro Birattari's pioneering work in this domain, as presented in his 2004 technical report and further elaborated upon in his 2009 monograph \"Tuning Metaheuristics - A Machine Learning Perspective\", has significantly contributed to the understanding of metaheuristic performance.\n\nBuilding on these foundational studies, researchers have developed innovative solutions for configuring metaheuristics. The concept of a racing algorithm, first introduced by Birattari et al. in their 2002 GECCO conference paper and later refined through F-Race and iterated F-Race, has emerged as a key strategy for optimizing metaheuristic performance.\n\nThis framework lays the groundwork for further advancements in dynamic algorithm configuration, aiming to establish a comprehensive understanding of how to optimize metaheuristics on diverse problem classes.",
+    "metadata": {
+        "source": "../../data/pdfs/Schede et al. - 2022 - A Survey of Methods for Automated Algorithm Config.pdf",
+        "chunk_idx": 150
+    }
+}

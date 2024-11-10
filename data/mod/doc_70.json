@@ -1,0 +1,7 @@
+{
+    "page_content": "Here's the modified document:\n\n**Parameter Candidates for Algorithm Portfolios**\n\nIn this stage, a set of parameter candidates suitable for different categories of problems is identified. These parameters are then used to construct an algorithm portfolio in the subsequent phase.\n\n3) **Algorithm Portfolio Construction**: The final phase of PPTA involves creating an algorithm portfolio by combining multiple instantiations of the same algorithm with varied parameters. This step can be considered a standalone module for solving real-world problems, leveraging the pre-optimized parameters obtained in the previous stage. As such, when faced with unknown issues, there is no need to retune parameters; instead, the portfolio's algorithm instances can be employed directly.\n\nGiven N sets of parameters (C = {ci|i=1, 2,...N}), the corresponding algorithm constituents set A = {Ai|i=1, 2,...N} can be obtained. Notably, all algorithms Ai are essentially the same, differing only in their parameter settings. To aid this process, the PAP framework is applied to support the development of an algorithm portfolio. All constituent algorithms operate in parallel, with periodic information sharing between them through a migration process.",
+    "metadata": {
+        "source": "../../data/pdfs/Tong et al. - 2019 - Algorithm Portfolio for Parameter Tuned Evolutiona.pdf",
+        "chunk_idx": 13
+    }
+}

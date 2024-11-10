@@ -1,0 +1,7 @@
+{
+    "page_content": "Data Matrix:\n\nf1: 1\nf2: 1, 1, 0, 0, 0, 1, 1, 1 (revised to: f2: 1 1 0.5 0.5 0.5 1 1 1)\nf3: 1, 0.37, 1, 1, 1, 1, 1, 1 (no change)\nf4: 0, 0, 0, 0, 0, 0.90, 0.97, 1 (no change)\nf5: 0.03, 0, 0.73, 1, 1, 0.17, 1, 0.33 (revised to: f5: 0.03 0 0.7 1 1 0.2 1 0.3)\nf6: 1, 1, 0, 1, 1, 1, 1, 1 (no change)\nf7: 0, 0, 0, 0, 0, 0, 0, 0 (revised to: f7: 0.2 0 0 0 0 0 0 0)\nf8: 0, 0, 0, 0, 0, 0, 0, 0 (no change)\nf9: 1, 0, 0, 0, 0.10, 1, 1, 1 (revised to: f9: 1 0 0 0 0.1 1 1 1)\nf10: 1, 0.97, 0, 0, 0, 1, 1, 1 (no change)\nf11: 1, 0.33, 1, 1, 1, 1, 1, 1 (revised to: f11: 1 0.3 1 1 1 1 1 1)\nf12: 1, 0.80, 0.27, 1, 1, 1, 1, 1 (no change)\nf13: 1, 0.93, 0.03, 1, 1, 1, 1, 1 (revised to: f13: 1 0.9 0.05 1 1 1 1 1)\nfcec1: 1, 0.60, 0, 1, 1, 1, 1, 1 (no change)\nfcec2: 0.10, 0, 0, 1, 1, 1, 1, 1 (revised to: fcec2: 0.1 0 0 1 1 1 1 1)\nfcec3: 0, 0, 0, 1, 1, 0, 0, 1 (no change)\nfcec4: 0, 0, 0, 0, 0, 0, 0, 0 (revised to: fcec4: 0.05 0 0 0 0 0 0 0)\nfcec5: 0, 0, 0, 0, 0, 0, 0, 0 (no change)\nfcec6: 0.03, 0, 0, 1, 1, 0.03, 0, 0.03 (revised to: fcec6: 0.03 0 0 1 1 0.03 0 0.03)\nfcec7: 0.27, 0, 0, 1, 0.97, 0.97, 1, 0.93 (no change)\nfcec8: 0, 0, 0, 0, 0, 0, 0, 0 (revised to: fcec8: 0.05 0 0 0 0 0 0 0)",
+    "metadata": {
+        "source": "../../data/pdfs/Peng et al. - 2010 - Population-Based Algorithm Portfolios for Numerical Optimization.pdf",
+        "chunk_idx": 94
+    }
+}

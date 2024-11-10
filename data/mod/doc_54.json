@@ -1,0 +1,7 @@
+{
+    "page_content": "The relationship between head-to-head minimax distinctions and equal sums is a complex one. While having equal sums does preclude the existence of such distinctions, the converse is less clear-cut. \n\nConsider a scenario where both algorithms are deterministic. In this case, for any given pair, the outcome will be identical for both algorithms, resulting in a one-to-one correspondence between the two outcomes. This implies that there can be no head-to-head minimax distinctions, as the minimax values will always coincide.\n\nHowever, if we consider a grid of all possible /40 and /122 pairs, assigning to each grid point the number of /102 that result in that specific pair, our constraints become apparent. Firstly, by the hypothesis that there are no head-to-head minimax distinctions, if any grid point has a non-zero value, its mirror image must also have a non-zero value. Secondly, according to the no-free-lunch theorem, the sum of all values in row /122 equals the sum of all values in column /122.\n\nThese two constraints do not necessarily imply that the distribution of numbers is symmetric under interchange of rows and columns, leaving room for further investigation into the relationship between equal sums and head-to-head minimax distinctions.",
+    "metadata": {
+        "source": "../../data/pdfs/Wolpert i Macready - 1997 - No free lunch theorems for optimization.pdf",
+        "chunk_idx": 42
+    }
+}

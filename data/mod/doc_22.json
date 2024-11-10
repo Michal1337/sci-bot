@@ -1,0 +1,7 @@
+{
+    "page_content": "The solution cost ratio is defined as c(\u27e8\u03b8,t\u27e9,\u03c0) = min_known_solution / \u03b8_cost_in_time_t, with quality equaling 0 or 1 for optimal planning. A sequential planning portfolio P comprises a sequence of pairs \u27e8\u03b8,t\u27e9, where \u03b8 is an algorithm configuration and t is the time allowed to run. The portfolio resulting from appending \u27e8\u03b8,t\u27e9 to P is denoted by P \u2295\u27e8\u03b8 ,t\u27e9.\n\nTwo quality scores are introduced: qsol(P,\u03c0) evaluates the performance of P on task \u03c0 by assigning the maximum solution quality achieved by any component in P. For satisfying portfolios, this score is determined as qsol(P,\u03c0) = max \u27e8\u03b8,t\u27e9\u2208P qsol(\u27e8\u03b8,t\u27e9,\u03c0).\n\nFollowing IPC evaluation criteria, agile portfolios are evaluated using qagile(P,\u03c0) = 1 / (1 + log10(t(P,\u03c0)/t\u22c6(\u03c0))). Here, t(P,\u03c0) represents the time P requires to solve \u03c0, and t\u22c6(\u03c0) is approximated by a set of minimum times any planner needs for task \u03c0.",
+    "metadata": {
+        "source": "../../data/pdfs/Seipp et al. - 2015 - Automatic configuration of sequential planning portfolios.pdf",
+        "chunk_idx": 13
+    }
+}

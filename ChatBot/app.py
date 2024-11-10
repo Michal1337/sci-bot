@@ -1,6 +1,6 @@
 import streamlit as st
 
-from Chat import ChatDCS
+from Chat import SciBot
 
 
 def reset_conversation() -> None:
@@ -35,7 +35,7 @@ def cs_body():
         st.session_state["messages"] = []
 
     if "assistant" not in st.session_state:
-        st.session_state["assistant"] = ChatDCS()
+        st.session_state["assistant"] = SciBot(llm="qwen2.5:7b-instruct-q4_0")
         st.session_state["assistant"].ingest(db_path)
 
     if "is_disabled" not in st.session_state:

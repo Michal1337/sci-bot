@@ -1,0 +1,7 @@
+{
+    "page_content": "In computational optimization, various methods rely on operator dominance and Pareto fronts for decision-making. Notably, Compass was paired with probability matching selection, but also integrated with D-MAB [143]. Additionally, Adaptive Operator Selection (AOS) has been approached as a full reinforcement learning problem by several researchers [173, 33, 160], differing from earlier methods that did not incorporate state information defined using EA feedback. In these novel approaches, preferences are learned for each distinct state, with separate operator selections made based on the current search state. A crucial consideration in adaptive parameter control, including operator selection, is the type of feedback utilized for control. Veerapen et al. [198] proposed and compared various utility measures for variation operators, combining exploration and exploitation metrics and applying Pareto-dominance to evaluate operator utility. Furthermore, Whitacre et al. [204] distinguished between feedback sources and statistical treatment thereof [112], suggesting several feedback sources (including offspring survival or population persistence) that can be averaged or analyzed for outliers in the sample data.",
+    "metadata": {
+        "source": "../../data/pdfs/Karafotias et al. - 2015 - Parameter Control in Evolutionary Algorithms Trends and Challenges.pdf",
+        "chunk_idx": 52
+    }
+}

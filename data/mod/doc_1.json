@@ -1,0 +1,7 @@
+{
+    "page_content": "The performance and efficiency of modern computational algorithms are often achieved using several heuristic mechanisms that interact in intricate, yet non-obvious ways. For instance, a DPLL-style complete solver for SAT (a paradigmatic NP-complete problem with significant applications in the design of robust software and hardware) may employ diverse heuristics for selecting variables to be instantiated first, as well as heuristic strategies for exploring initial values for these variables and managing logical constraints derived from failed solution attempts. The activation, interaction, and precise behavior of these mechanisms are frequently controlled by adjustable parameters, and the settings of such parameters have a substantial impact on the performance.\n\nWe note that the application of heuristic techniques does not necessarily imply that the resulting algorithms are incomplete or lack proven performance guarantees. Rather, it often leads to empirical performance far surpassing the bounds guaranteed by rigorous theoretical analysis.\n\nThe efficiency with which a heuristic algorithm solves a given problem instance or class of problems is highly dependent on the specific settings and configurations used.",
+    "metadata": {
+        "source": "../../data/pdfs/Hamadi et al. - 2012 - Autonomous Search.pdf",
+        "chunk_idx": 1
+    }
+}

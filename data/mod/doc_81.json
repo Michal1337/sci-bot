@@ -1,0 +1,7 @@
+{
+    "page_content": "**Ranking of Con\ufb01gurations**\n\nTables A.16 - A.19 provide a detailed analysis of the performance of various approaches in solving optimization problems.\n\nThe results show that lower values indicate better solutions, with more instances achieving superior outcomes.\n\n **Comparison of Optimization Algorithms**\n\nTable A.11 compares the mean function values and standard errors for the final solutions obtained by DE-Posik-2012 and PD on the COCO benchmark set. The Wilcoxon Signed Rank Test was used to determine statistically significant differences between the algorithms' performance.\n\n**Function-by-Function Analysis**\n\n| Function | D5 (DE) | D5 (PD) | Improvement |\n| --- | --- | --- | --- |\n| f1    | 0 \u00b1 0 | 0 \u00b1 0 | + |\n| f2    | 0 \u00b1 0 | 0 \u00b1 0 | + |\n| f3    | 0 \u00b1 0 | 0.13 \u00b1 0.35 | - |\n| f4    | 0 \u00b1 0 | 0.53 \u00b1 0.51 | - |\n| f5    | 0 \u00b1 0 | 0 \u00b1 0 | + |\n| f6    | 0 \u00b1 0 | 0 \u00b1 0 | + |\n| f7    | 0 \u00b1 0 | 0 \u00b1 0 | - |\n\n**Notation:**\n\n* \"\u00b1\" denotes standard error.\n* \"+\" indicates that PD significantly outperformed DE-Posik-2012.\n* \"=\" indicates no statistically significant difference between the two algorithms.\n* \"-\" indicates that DE-Posik-2012 outperformed PD.",
+    "metadata": {
+        "source": "../../data/pdfs/Okulewicz et al. - 2022 - Self-Adapting Particle Swarm Optimization for cont.pdf",
+        "chunk_idx": 87
+    }
+}

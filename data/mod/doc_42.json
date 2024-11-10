@@ -1,0 +1,7 @@
+{
+    "page_content": "We present the test performance metrics for various algorithm configurations (penalized average runtime over test instances) including **mean \u00b1 stddev** of test results across ten runs of BasicILS(100) & FocusedILS (each run for two CPU days), as well as the best-performing run in terms of training performance. The **best-performing** configuration found by FocusedILS, along with its algorithm configurations, are listed online at http://www.cs.ubc.ca/labs/beta/Projects/ParamILS/results.html. The \"Fig.\" column provides a reference to scatter plots comparing the performance of these configurations against algorithm defaults.\n\nOur investigation into parameter tuning process (300 CPU seconds) revealed that this performance did not extend to larger cutoff times used in our tests (3600 CPU seconds). Notably, the parameter configuration found by FocusedILS demonstrated good generalizability to unseen test data but lacked robustness at increased cutoff times.\n\n8. Review of ParamILS Applications\nWe provide an overview of various ParamILS applications, some dating back to earlier stages of its development and others being recent, showcasing its versatility and utility.",
+    "metadata": {
+        "source": "../../data/pdfs/Hutter et al. - 2009 - ParamILS An Automatic Algorithm Configuration Framework.pdf",
+        "chunk_idx": 95
+    }
+}

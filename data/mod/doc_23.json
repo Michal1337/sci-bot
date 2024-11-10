@@ -1,0 +1,7 @@
+{
+    "page_content": "Here is the modified document:\n\nAlgorithm 1: BasicILS(N)\n\nInitialize \u03b8inc = \u03b80;1\n\nwhile not TerminationCriterion() do\n    \u03b8 \u2190 random \u03b8 \u2208 \u0398;\n    if betterN(\u03b8, \u03b8inc) then\n        \u03b8inc \u2190 \u03b8;\nreturn \u03b8inc;\n\n6.2 Empirical Comparison of BasicILS and Simple Baselines\n\nIn this section, we evaluate the effectiveness of BasicILS(N) against two of its components:\n\u2022 A simple random search, used in BasicILS for initialization (dubbed RandomSearch(N)), as per Algorithm 2; and\n\u2022 A simple local search, the same type of iterative first improvement search used in BasicILS(N), referred to as SimpleLS(N).\n\nOur evaluation focuses on comparing the performance of these methods on the training set, without adaptive capping. We aim to assess how effectively each approach searches the space of parameter configurations.\n\nTheoretical expectations suggest that if there is sufficient structure in the search space, BasicILS should outperform RandomSearch. Conversely, if local minima exist, BasicILS is expected to perform better than SimpleLS.\n\nOur experiments confirm that BasicILS indeed offers superior performance, making it a compelling choice for parameter configuration search.",
+    "metadata": {
+        "source": "../../data/pdfs/Hutter et al. - 2009 - ParamILS An Automatic Algorithm Configuration Framework.pdf",
+        "chunk_idx": 69
+    }
+}

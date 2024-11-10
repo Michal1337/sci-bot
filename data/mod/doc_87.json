@@ -1,0 +1,7 @@
+{
+    "page_content": "The performance insensitivity of PAP instantiations to the migration parameters was evaluated by counting the number of benchmark functions for which all 16 parameter pairs made no difference. The results are summarized in Table IX, showing that the worst-case instantiation (SaNSDE+wPSO+G3PCX) is insensitive to migration parameters on 18 out of 27 functions.\n\nIn further analysis of PAP's efficacy, it was noted that the constituent algorithms should be carefully chosen to be complementary. However, this assumption may not fully explain PAP's performance. To investigate this, an additional experiment was conducted to compare PAP with parallel implementations of its constituent algorithms.\n\nThis comparison involved running the PAP instantiation with four constituent algorithms in parallel, and comparing it to the individual parallel versions of each algorithm: parallel SaNSDE (PDE), parallel wPSO (PPSO), parallel G3PCX (PPCX), and parallel CMA-ES (PES).",
+    "metadata": {
+        "source": "../../data/pdfs/Peng et al. - 2010 - Population-Based Algorithm Portfolios for Numerical Optimization.pdf",
+        "chunk_idx": 83
+    }
+}

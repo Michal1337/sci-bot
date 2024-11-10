@@ -1,0 +1,7 @@
+{
+    "page_content": "Variable Trees for Optimization: A Visual Representation of Problem Complexity 147\n\nThe variable tree provides a visual representation of the relationships between variables in an optimization problem. In this context, a variable tree is a graph where each node represents a variable, and edges connect nodes that interact with one another through mathematical operations.\n\nFor instance, consider the minimization function:\n\n(1 - x1) * (x2 sin(\u03c0(x2 - x3)) + x3) + 2*x1 * (|x5 - x3| + (x2*x3 - 1)^2) + (x4 - 2)^2\n\nHere, the variables x1, x2, and x3 are connected through the trigonometric function sin(\u03c0(x2 - x3)). Similarly, x1 interacts with x5 and x3 via the absolute value expression |x5 - x3|. The variable x4 is independent of the other variables in this equation.\n\nFig. 1. Variable Tree for Minimization Function\n\nIn Figure 1, we illustrate a variable tree for the minimization function. Each node represents a variable (x1-x5), and branches leading to children nodes indicate mathematical operations between variables. The respective values of categorical variables are labelled on their respective nodes. This visual representation can aid in understanding problem complexity and identifying potential areas for optimization.\n\nFig. 2. Crossover Operator",
+    "metadata": {
+        "source": "../../data/pdfs/Ans\u00f3tegui et al. - 2009 - A Gender-Based Genetic Algorithm for the Automatic Configuration of Algorithms.pdf",
+        "chunk_idx": 13
+    }
+}

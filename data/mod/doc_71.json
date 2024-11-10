@@ -1,0 +1,7 @@
+{
+    "page_content": "The fundamental notion of algorithms can be restated as a comparison between the performance of an algorithm on its own set versus all other possible sets. In essence, if a given algorithm performs better (on average) with a certain subset of algorithms, it will perform worse (on average) compared to those remaining in the broader universe of algorithms.\n\nThis implication has significant consequences for our understanding of search algorithms and their corresponding results. Specifically, just as there are no universally effective search algorithms, there exist no inherently benevolent procedures that can guarantee superior performance over random choice regardless of the employed algorithm. In fact, under certain conditions, \"foolish\" selecting methods may outperform \"intelligent\" ones.\n\nThe specific characteristics required for a rational choosing procedure to surpass an irrational one remain unknown. As such, we are left with the realization that, in some instances, even the most basic and straightforward approach can excel over more sophisticated alternatives, particularly when considering all possible algorithmic combinations within a given set.",
+    "metadata": {
+        "source": "../../data/pdfs/Wolpert i Macready - 1997 - No free lunch theorems for optimization.pdf",
+        "chunk_idx": 50
+    }
+}

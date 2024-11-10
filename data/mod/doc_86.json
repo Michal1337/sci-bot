@@ -1,0 +1,7 @@
+{
+    "page_content": "5. Empirical results for portfolio design\n5.1. Constraint satisfaction\n\nTo devise optimal portfolios, we analyze the runtime profiles provided in Fig. 2 (Section 3), which exhibit a distinctive trend where Brelaz-S excels initially and R-Brelaz-R prevails towards the end.\n\nIt is essential to note that obtaining detailed runtime distributions for portfolio evaluation may not be feasible in real-world scenarios. However, scaled-down problem instances can still yield valuable insights for effective portfolio selection. Additionally, within a specific application domain, search techniques often exhibit consistent behavior on instances with similar structural characteristics. In such cases, the runtime distributions of a few representative instances can serve as reliable approximations for portfolio design.\n\nFig. 5 illustrates the expected run times and standard deviations of portfolios for 2, 5, 10, and 20 processors (derived using the expressions provided). Notably, with two processors, the R-Brelaz-R portfolio, executed twice, achieves the lowest expected runtime and standard deviation, outperforming the other 2-processor portfolios.",
+    "metadata": {
+        "source": "../../data/pdfs/Gomes i Selman - 2001 - Algorithm portfolios.pdf",
+        "chunk_idx": 27
+    }
+}

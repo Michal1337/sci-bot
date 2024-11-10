@@ -1,0 +1,7 @@
+{
+    "page_content": "The optimal con\ufb01guration itself is always considered \"good enough\". A fundamental limitation of any optimization approach is that a certain proportion of problem instances may not be resolved by it.\n\n6. Of course, the choice of con\ufb01guration parameters is not a binary decision. Rather, it should be done in such a way that the proportion of unresolved problem instances is tolerable while the (\u03ba-capped) expected runtime remains close to optimal. This raises important questions about how to select suitable timeouts.\n\n7. Technically, R(\u03b8) = R\u221e(\u03b8).\n\nThe notion of ( \u03b5,\u03b4)-optimality provides an intuitive answer to this question. A con\ufb01guration is considered ( \u03b5,\u03b4)-optimal if there exists a timeout \u03ba \u22650 such that it is at least as large as the \u03b4-quantile of the con\ufb01guration's runtime distribution and the \u03ba-capped expected runtime is within (1 + \u03b5) of the optimal one. Formally,\n\n\u03b8is (\u03b5,\u03b4)-optimal \u21d4 \u2203\u03ba\u22650 : R\u03ba(\u03b8) \u2264(1 + \u03b5)OPT \u2227P(i\u223cc(i,\u03b8) >\u03ba) \u2264\u03b4.",
+    "metadata": {
+        "source": "../../data/pdfs/Schede et al. - 2022 - A Survey of Methods for Automated Algorithm Config.pdf",
+        "chunk_idx": 77
+    }
+}

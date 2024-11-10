@@ -1,0 +1,7 @@
+{
+    "page_content": "Improvement of Parametric Metaheuristics: A Theoretical and Empirical Study \n\nIn this study, we examine two variants of parametric local search (ParamRLS) for optimization problems. Firstly, ParamRLS-T focuses on minimizing the optimization time as the target metric. Secondly, ParamRLS-F seeks to identify the con\ufb01guration yielding the best-found \ufb01tness value.\n\nTheoretical analysis of RLS k reveals that this local search algorithm has a single parameter, k, which determines the number of bits in the con\ufb01guration flipped during each iteration of the search. \n\nApplication of ParamRLS to (1+1)EA\n\nBuilding on previous research by Hall et al. (2020a), we investigate the tuning of the mutation rate \u03c7 for the target algorithm (1 + 1)\u03c7EA using ParamRLS. The (1 + 1)\u03c7EA operates by independently flipping each bit of the current con\ufb01guration with probability \u03c7/n.\n\nTheoretical analysis reveals that all con\ufb01gurators employing the runtime metric as a performance measure necessitate a timeout at least as large as the expected time to identify the optimal con\ufb01guration. This implies that this problem scenario requires larger timeouts than when using the best \ufb01tness performance metric.\n\nInspired by these insights, we also explore the application of a harmonic mutation operator in optimizing optimization algorithms.",
+    "metadata": {
+        "source": "../../data/pdfs/Schede et al. - 2022 - A Survey of Methods for Automated Algorithm Config.pdf",
+        "chunk_idx": 91
+    }
+}

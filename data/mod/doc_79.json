@@ -1,0 +1,7 @@
+{
+    "page_content": "The model-based optimization process initiated by Efficient Global Optimization (EGO) begins with approximately 10k initial design points generated using a k-dimensional space-filling Latin Hypercube Design (LHD). Following response value measurements for these settings, a DACE model with 2\u00b7k+2 parameters is fitted to the pairs of design points and corresponding response values, utilizing maximum likelihood estimates. The resulting model's performance is assessed through standardized cross-validated residuals, which indicate the extent to which its predictions align with observed response values on the used design points. If the initial model is deemed unsatisfactory, response values may be transformed using a log or inverse transformation (e.g., applying the function ln(y) or 1/y), and the model refitted.\n\nSubsequently, an adequate initial model serves as the basis for determining a new design point to be evaluated, guided by an expected improvement criterion. The expected improvement measure employed in this context leverages the current DACE model to estimate the anticipated improvement over the best response value measured thus far (f_min) at any given design point x. This is formally defined as EI(x) := E[max{ f_min - F\u0302(x), 0}], where F\u0302(x) represents the random variable describing the model's predictions for the response at point x.",
+    "metadata": {
+        "source": "../../data/pdfs/Hamadi et al. - 2012 - Autonomous Search.pdf",
+        "chunk_idx": 56
+    }
+}

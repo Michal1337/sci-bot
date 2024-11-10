@@ -1,0 +1,7 @@
+{
+    "page_content": "Here is the modified document:\n\n5. Unlike previous worst-case high-probability bounds, this paper derives data-dependent high-probability bounds based on the empirical Rademacher complexity of the class of functions approximating the target function C with respect to the L\u221e-norm. This result leverages the fact that if a class of functions has small Rademacher complexity, then so does its dual class of functions approximating the target's dual class C\u0398. Notably, this relies crucially on approximation in the L\u221e-norm, as it is shown that no non-trivial generalization guarantees can be derived when approximation holds only under the Lp-norm with p < \u221e.\n\n5. Rademacher complexity is a fundamental measure of function class complexity (Bartlett & Mendelson, 2003), recently gaining significant attention in automated algorithm configuration (Kleinberg et al., 2017).\n\n6.2 Runtime Analysis\nInitiated by the work on Automated Configuration (AC) problem design, researchers have started exploring theoretically grounded approaches regarding the design and analysis of AC algorithms.",
+    "metadata": {
+        "source": "../../data/pdfs/Schede et al. - 2022 - A Survey of Methods for Automated Algorithm Config.pdf",
+        "chunk_idx": 73
+    }
+}

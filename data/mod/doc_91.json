@@ -1,0 +1,7 @@
+{
+    "page_content": "The user of LKH-2 can limit the search for non-sequential moves by setting a maximum threshold for the number of cycles that can be merged, and a maximum threshold for alternating cycles used for merging.\n\nImplementation of cycle patching in LKH-2 is described as follows. To facilitate understanding, an algorithm using only one alternating cycle will first be presented. To accomplish this, we need to navigate nodes within the smallest cycle component (Rule 4), and quickly identify which cycle a given node belongs to (Rule 3). This requires determining the permutation p corresponding to the order of nodes t1,...t2k on the tour in a clockwise direction, starting with t1.\n\nFor instance, if we consider the non-feasible 5-opt move shown in Fig. 9, the permutation would be p = (12349107856). Next, the total number of cycles is determined and each node t1,...t2k is assigned a label indicating its respective cycle number.",
+    "metadata": {
+        "source": "../../data/pdfs/Helsgaun - 2009 - General k-opt submoves for the Lin\u2013Kernighan TSP heuristic.pdf",
+        "chunk_idx": 30
+    }
+}

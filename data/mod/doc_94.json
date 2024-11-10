@@ -1,0 +1,7 @@
+{
+    "page_content": "Computational components possess knowledge of the entire problem instance. This particular type of decomposition is especially significant when dealing with substantial formulas; for example, in hardware verification via deep BMC unwindings (Ganai et al., 2006). On one hand, determining an optimal decomposition that strikes a balance between subproblem size is relatively straightforward for SAT problems. However, the resulting subproblems are typically not balanced in terms of their difficulty level.\n\nOn the other hand, identifying a suitable instance decomposition that minimizes shared variables presents a challenging problem in itself. Consequently, approximations may yield better overall performance. Recent research has demonstrated that crude approximations can be rectified quickly through the use of Craig interpolation procedures. These techniques allow for the synthesis of implied facts (known as interpolants) from unsatisfiable implications A \u2192 B, such that A \u2192 I \u2192 B and I \u2283 A \u2229 B.\n\nIt has been shown not only that integrating these techniques into a SAT solver presents numerous opportunities for parallel processing but also that dynamic instance decompositions may even enhance the performance of a sequential SAT solver when combined with well-suited optimization strategies.",
+    "metadata": {
+        "source": "../../data/pdfs/Hamadi i Wintersteiger - 2013 - Seven challenges in parallel SAT solving.pdf",
+        "chunk_idx": 18
+    }
+}

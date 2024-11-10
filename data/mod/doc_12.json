@@ -1,0 +1,7 @@
+{
+    "page_content": "Here is a rephrased and slightly modified version of the provided scientific paper:\n\nThe user of LKH-2 can refine its search by limiting the scope of non-sequential moves, setting an upper bound on the number of cycles to be patched and the alternating cycles used for patching.\n\nTo facilitate understanding of cycle patching implementation in LKH-2, we will describe a simplified algorithm that employs a single alternating cycle. This requires two key functionalities: traversing nodes belonging to the smallest cycle component (Criterion 4), and rapidly determining which current cycle a given node belongs to (Criterion 3).\n\nFor this purpose, we first identify the permutation p representing the clockwise order of nodes t1,... tk on the tour, starting with t1. For example, consider the non-feasible 5-opt move shown in Fig. 9, where p = (12349107856 ).\n\nNext, LKH-2 determines the number of cycles and assigns a unique label to each node t1,... tk denoting its corresponding cycle membership.\n\nExecution of the 5-opt move illustrated in Fig. 9 demonstrates this process.",
+    "metadata": {
+        "source": "../../data/pdfs/Helsgaun - 2009 - General k-opt submoves for the Lin\u2013Kernighan TSP heuristic.pdf",
+        "chunk_idx": 30
+    }
+}

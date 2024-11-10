@@ -1,0 +1,7 @@
+{
+    "page_content": "Below is the modified document:\n\nThe benchmark sets used in this study are summarized in Table 1. From these sets, multiple problems were selected for training, while the remaining ones were utilized for testing purposes.\n\nSpecifically, the training set comprises a total of 17 Many-Objective Problems (MOPs), which include ZDT3-6, DTLZ2-5, WFG1, WFG5-6, WFG9, UF3-4, UF6-7, and UF10. Conversely, the testing set contains a total of 15 MOPs, which consist of ZDT1-2, DTLZ1, DTLZ6-7, WFG2-4, WFG7-8, UF1-2, UF5, and UF8-9.\n\nTable 1. The problem benchmark sets used in the experiments.\nProblem Decision Vector Dimension (n) Objective Vector Dimension (m)\nZDT1-3 30 2\nZDT4 10 2\nZDT5 11 2\nZDT6 10 2\nDTLZ1-7 11 2\nWFG1-9 12 3\nUF1-7 30 2\nUF8-10 30 3\n\nTo construct an NSGA-II+/PAP, one needs to provide a training set of MOPs (detailed in Section 5.1) and an algorithm configuration space. The algorithm configuration space is defined based on five variants of NSGA-II [4], each adopting a different parameterized evolutionary operator as defined by Equations (2)-(9). All the foundation algorithms, along with their evolutionary operators and parameters, are used to develop the proposed approach.",
+    "metadata": {
+        "source": "../../data/pdfs/Ma et al. - 2023 - Enhancing Multi-Objective Optimization with Automa.pdf",
+        "chunk_idx": 29
+    }
+}

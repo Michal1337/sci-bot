@@ -1,0 +1,7 @@
+{
+    "page_content": "D. Comparison Against PARHYDRA with Augmented Training Data\nGiven that GAST generates instances for configuring portfolios, while existing approaches do not involve instance generation, we consider a scenario where the former is provided with a significantly larger number of generated instances. A natural inquiry arises: If sufficient instances are produced, how would existing methods perform when compared against GAST? If these existing approaches could reach or surpass the performance level of GAST, it would imply that generating enough instances and subsequently utilizing established portfolio construction techniques might suffice for handling data-scarce/biased scenarios.\n\nTABLE V\nTEST RESULTS IN TERMS OF MEAN \u00b1 STDDEV OF THE PAR-10 SCORES ACROSS FIVE RUNS OVER THE TEST SET IN THE 8S AT SCENARIOS , THAT IS, SAT-SMALL-BIAS-1/2/3/4. \"PARHYDRA-A\" REFERS TO PARHYDRA WITH AUGMENTED TRAINING DATA.\n\nGAST               |  PARHYDRA-A\n------------------|-------------\nMean \u00b1 STDDEV      | Mean \u00b1 STDDEV\n0.9879 \u00b1 0.0035   | 0.9863 \u00b1 0.0041\n0.9806 \u00b1 0.0058   | 0.9782 \u00b1 0.0064\n0.9743 \u00b1 0.0073   | 0.9729 \u00b1 0.0083\n0.9675 \u00b1 0.0092   | 0.9661 \u00b1 0.0102\n0.9604 \u00b1 0.0111   | 0.9588 \u00b1 0.0121",
+    "metadata": {
+        "source": "../../data/pdfs/Liu et al. - 2020 - Generative Adversarial Construction of Parallel Po.pdf",
+        "chunk_idx": 53
+    }
+}

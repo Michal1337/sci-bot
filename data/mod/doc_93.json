@@ -1,0 +1,7 @@
+{
+    "page_content": "7 Conclusion\nThe present study built upon earlier research in sequential model-based optimization (SMBO) to address the comprehensive configuration of algorithms. SMBO had previously been applied exclusively to numerical parameter optimization on individual problem instances. Our work overcomes these limitations, enabling the configuration of categorical parameters and multiple problem instances. Four key technical innovations made this possible: firstly, a novel intensification mechanism utilizing blocked comparisons between configurations; secondly, an alternative response surface model class, random forests, that facilitates handling categorical parameters and multiple instances; thirdly, a new optimization procedure for selecting the most promising parameter configuration in a large mixed categorical/numerical space; and fourthly, these innovations collectively enabled SMBO to tackle general algorithm configuration problems.\n\nFig. 5. Visual comparison of configuration procedures for comprehensive algorithm configuration scenarios.",
+    "metadata": {
+        "source": "../../data/pdfs/Hutter et al. - 2011 - Sequential Model-Based Optimization for General Algorithm Configuration.pdf",
+        "chunk_idx": 63
+    }
+}

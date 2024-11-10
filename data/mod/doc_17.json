@@ -1,0 +1,7 @@
+{
+    "page_content": "Document:\n\nQuality scores for FD-Autotune.{q,s}, FD-Autotune-SMAC.{q,s}and Cedalion (with budget 10h) on the training set from Fawcett et al. (2011) and the test set using the same task distribution are presented in Table 3.\n\nResults for individual models trained with a time budget of 10 hours are shown below:\n\nFD-Autotune.{q,s}: \nTraining: 540 tasks, Average quality score: 460.58\nBarman: 60 tasks, Quality score: 59.33\nBlocksworld: 60 tasks, Quality score: 28.10\nDepots: 60 tasks, Quality score: 39.26\nGripper: 60 tasks, Quality score: 59.75\nParking: 60 tasks, Quality score: 53.27\nRover: 60 tasks, Quality score: 52.79\nSatellite: 60 tasks, Quality score: 57.71\nSpanner: 60 tasks, Quality score: 60.00\nTpp: 60 tasks, Quality score: 52.79\n\nTest set results:\nSum (540): Average quality score: 463.00\nIndividual models' test scores:\nBarman: 50.41\nBlocksworld: 27.56\nDepots: 57.34\nGripper: 50.41\nParking: 39.31\nRover: 58.36\nSatellite: 49.62\nSpanner: 60.00\nTpp: 43.77\n\nFD-Autotune-SMAC.{q,s}:\nTraining: 540 tasks, Average quality score: 506.03\nTest set results:\nSum (540): Average quality score: 501.46\n\nCedalion:\nTraining: 540 tasks, Average quality score: 438.50\nTest set results:\nSum (540): Average quality score: 436.14",
+    "metadata": {
+        "source": "../../data/pdfs/Seipp et al. - 2015 - Automatic configuration of sequential planning portfolios.pdf",
+        "chunk_idx": 32
+    }
+}

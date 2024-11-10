@@ -1,0 +1,7 @@
+{
+    "page_content": "Here is the modified document:\n\n13: Update Is flag: \nIs \u2190 Is - {ins}, I\u03c0(j) \u2190 I\u03c0(j) \u222a {ins} \n14: Add instance to Tdone set: Tdone \u2190 Tdone \u222a {ins}\n15: Terminate current iteration; proceed to next if applicable\n16-17: End conditional loop and iteration\n18: If new instance not found in Tdone, add it to Tremain set\n19: End while loop\n20: Update final set of instances: T \u2190 Tremain\n21-22: Exit algorithm if both Tdone and Tremain are empty; return remaining instances\n23: Output result as list I1, ...Ik",
+    "metadata": {
+        "source": "../../data/pdfs/Liu et al. - 2019 - Automatic Construction of Parallel Portfolios via .pdf",
+        "chunk_idx": 51
+    }
+}

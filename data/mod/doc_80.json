@@ -1,0 +1,7 @@
+{
+    "page_content": "Table 7 Results for E100k.0 (full patching, 1 trial, 10 runs)\n\nk   HK gap (%)    Time (s)\nMin Avg Max Min Avg Max\n80     .741      0 .762      0 .789     60 104 144\n90     .739      0 .755      0 .781     130 245 384\n100    .737      0 .749      0 .777     320 538 764\n150    .730      0 .743      0 .766     1030 1845 2743\n200    .725      0 .739      0 .765     2440 4354 6452\n\nGeneral k-opt submoves for the Lin\u2013Kernighan TSP heuristic\n\n6.1.2 Results for E100k.0 (Continued)\n\nAs can be seen from Table 8, the findings of the previous section also hold true for this larger instance: using non-sequential moves yields improved performance.\n\nTable 9 Results for E100k.0 (no patching, 1 trial, 10 runs)\n\nk   HK gap (%)    Time (s)\nMin Avg Max Min Avg Max\n30     .023      0 .056      0 .098      0 1 2\n40     .845      0 .880      0 .934      2 4 7\n50     .796      0 .829      0 .892      8 18 33\n60     .778      0 .800      0 .839      23 51 91\n70     .774      0 .793      0 .814      64 143 246\n\nTable 10 Results for E100k.0 (full patching, 1 trial, 10 runs)\n\nk   HK gap (%)    Time (s)\nMin Avg Max Min Avg Max\n90     .737      0 .749      0 .775     400 730 1069\n110    .735      0 .745      0 .772     970 1763 2556\n130    .732      0 .743      0 .768     2430 4467 6635",
+    "metadata": {
+        "source": "../../data/pdfs/Helsgaun - 2009 - General k-opt submoves for the Lin\u2013Kernighan TSP heuristic.pdf",
+        "chunk_idx": 62
+    }
+}

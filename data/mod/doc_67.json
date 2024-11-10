@@ -1,0 +1,7 @@
+{
+    "page_content": "Here's the modified document:\n\nFigure 1 illustrates the situation for k=3. Figure 1(a) presents tour T, highlighting key points X and Y; Figure 1(b) demonstrates the resulting tour T'. Notably, we have sequentially numbered the affected links in a logical manner: xi and yi share an endpoint, while yi and xi+1 also share an endpoint (where xk+1 =xi). It is generally feasible to perform this numbering, converting T to T' step by step. Figure 2 depicts a rare instance where such sequential numbering is not possible. This scenario occurred infrequently in the problems we analyzed.\n\nAssuming that the necessary numbering can be accomplished, our goal is to find the sequence of exchanges needed to reduce T to T' while satisfying f(T') <f (T). Since the outcome, T', is unknown, we aim to identify any feasible sequence that decreases the value of f with each iteration on T'. This process continues until no further reduction can be achieved.\n\nLet the lengths of xi and yi be lxil and Iyili, respectively. Define gi = lxii - Iyili as the gain from exchanging xi with yi. Although some values of gi may be negative, it is evident that if f(T') <f (T), we have gi = f(T) - f(T') >0. This indicates a positive gain in each exchange, which forms part of our proof strategy.",
+    "metadata": {
+        "source": "../../data/pdfs/Lin i Kernighan - 1973 - An Effective Heuristic Algorithm for the Traveling-Salesman Problem.pdf",
+        "chunk_idx": 14
+    }
+}
