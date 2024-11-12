@@ -1,3 +1,19 @@
+"""
+Simple script to convert pdfs to faiss index. The pdfs are first loaded and converted to Document objects.
+The documents are then split into chunks of text using the RecursiveCharacterTextSplitter.
+The chunks are then converted to embeddings using the HuggingFaceInstructEmbeddings.
+The embeddings are then stored in a faiss index.
+
+Args:
+    --file_path (str): Path to the folder containing pdfs
+    --save_path (str): Path to save the faiss index
+
+Example:
+    python pdf2faiss.py --file_path /path/to/pdfs --save_path /path/to/save
+
+Note:
+If the save path exists, the script will try to load the index from the save path and add the new documents to the index.
+"""
 import argparse
 import os
 from typing import List
