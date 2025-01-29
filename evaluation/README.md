@@ -51,27 +51,17 @@ The second part of our evaluation process focused on the **SciBot** chatbot, whi
    For each question, the chatbot generated responses based on the `snowflake-arctic-embed` vector store and the LLM models mentioned above. The response, response time, and the retrieved context (six paper chunks) were saved. The response generation is handled in `chatbot/gen_responses.ipynb`. The responses are saved in `data/llm_eval/real_outputs.csv`.
 
 3. **Ground Truth Generation:**  
-   Ground truth answers for the 60 questions were generated using the `GPT-4o-mini` model. The model was provided with the questions and their corresponding retrieved contexts (six paper chunks for each question). This process ensured that the answers were based solely on the retrieved contexts, mitigating any knowledge advantage of the GPT model. The ground truth generation is detailed in `chatbot/gen_ground_truth.ipynb`. The ground truths are saved in `data/llm_eval/real_outputs_with_gt.csv`.
+   Ground truth answers for the 60 questions were generated using the `GPT-4o-mini` model. The model was provided with the questions and their corresponding retrieved contexts (six paper chunks for each question). This process ensured that the answers were based solely on the retrieved contexts, mitigating any knowledge advantage of the GPT model. The ground truth generation is done in `chatbot/gen_ground_truth.ipynb`. The ground truths are saved in `data/llm_eval/real_outputs_with_gt.csv`.
 
 4. **Evaluation with `deepeval`:**  
    The responses were evaluated using the `deepeval` package, which employs the `GPT-4o-mini` model as the evaluator. This evaluator scores the responses based on:
-   - **Answer Relevancy Metric**
-   - **Faithfulness Metric**
-   - **Contextual Precision**
-   - **Contextual Recall**
-   - **Contextual Relevancy**
+   - **Answer Relevancy Metric:** Evaluates how well the response aligns with the question.
+   - **Faithfulness Metric:** Measures factual consistency with the provided context.
+   - **Contextual Precision:** Assesses the proportion of relevant information in the response.
+   - **Contextual Recall:** Evaluates the chatbot's ability to extract relevant information from the context.
+   - **Contextual Relevancy:** Combines precision and recall to assess overall contextual alignment.
 
    The evaluation process is performed in `chatbot/evaluate_chatbot.ipynb`.
-
-### Key Metrics
-
-The five key metrics used for chatbot evaluation are:
-
-- **Answer Relevancy Metric:** Evaluates how well the response aligns with the question.
-- **Faithfulness Metric:** Measures factual consistency with the provided context.
-- **Contextual Precision:** Assesses the proportion of relevant information in the response.
-- **Contextual Recall:** Evaluates the chatbot's ability to extract relevant information from the context.
-- **Contextual Relevancy:** Combines precision and recall to assess overall contextual alignment.
 
 All results were saved to `data/results/llm_metrics.csv`.
 
