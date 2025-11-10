@@ -2,9 +2,11 @@
 
 This project is a Retrieval-Augmented Generation (RAG) Chatbot for Scientific Papers designed to assist users in navigating, summarizing, and understanding scientific literature. Built as a web app, this tool allows users to ask complex questions about scientific content, receive precise answers, and engage with large volumes of research material more interactively and efficiently.
 
+The RAG system was evaluated with the help of the `deepeval` Python package. Note that the evaluation module requires additional dependencies.
+
 ## Setup
 
-1. Install dependencies: ```pip install -r ChatBot/requirements.txt```
+1. Install dependencies: ```pip install -r requirements.txt```
 2. Install Ollama - https://ollama.com/download
 3. Download LLM - ```ollama pull qwen2.5:7b-instruct-q4_0```
 4. Run app: ```python -m ChatBot/streamlit run app.py```
